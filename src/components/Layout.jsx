@@ -20,7 +20,7 @@ export default function Layout() {
         <Sidebar collapsed={collapsed} onToggle={() => setCollapsed(!collapsed)} />
       </div>
       <div className={`lg:hidden fixed z-40 transition-transform duration-300 ${mobileOpen ? 'translate-x-0' : '-translate-x-full'}`}>
-        <Sidebar collapsed={false} onToggle={() => setMobileOpen(false)} />
+        <Sidebar collapsed={true} onToggle={() => setMobileOpen(false)} />
       </div>
 
       {/* Main content */}

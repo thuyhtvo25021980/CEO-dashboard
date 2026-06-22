@@ -23,6 +23,12 @@ export default function Sidebar({ collapsed, onToggle }) {
   const location = useLocation();
   const { isDark, toggleTheme, userRole, t } = useTheme();
 
+  const handleNavClick = () => {
+    if (window.innerWidth < 1024) {
+      onToggle(); // Closes the drawer on mobile
+    }
+  };
+
   const filteredNavItems = navItems.filter(item => {
     if (item.path === '/settings' || item.path === '/') return true;
     if (userRole === 'CFO') {
@@ -35,18 +41,16 @@ export default function Sidebar({ collapsed, onToggle }) {
   });
 
   return (
-    <aside className={`fixed top-0 left-0 h-screen z-40 bg-surface-card border-r border-border-subtle flex flex-col transition-all duration-300 ${collapsed ? 'w-[68px]' : 'w-[240px]'}`}>
+    <aside className={`fixed top-0 left-0 h-screen z-40 bg-surface-card border-r border-border-subtle flex flex-col transition-all duration-300 group/sidebar ${collapsed ? 'w-[68px] hover:w-[240px]' : 'w-[240px]'}`}>
       {/* Logo */}
       <div className="flex items-center gap-3 px-4 h-16 border-b border-border-subtle shrink-0">
         <div className="w-9 h-9 rounded-lg overflow-hidden flex items-center justify-center shrink-0 border border-border-subtle bg-white">
           <img src={logoUrl} alt="Sunext" className="w-full h-full object-contain" />
         </div>
-        {!collapsed && (
-          <div className="overflow-hidden">
-            <p className="text-sm font-bold text-text-primary leading-tight">Sunext</p>
-            <p className="text-[10px] text-text-muted">CEO Dashboard</p>
-          </div>
-        )}
+        <div className={`overflow-hidden ${collapsed ? 'hidden group-hover/sidebar:block' : 'block'}`}>
+          <p className="text-sm font-bold text-text-primary leading-tight">Sunext</p>
+          <p className="text-[10px] text-text-muted">CEO Dashboard</p>
+        </div>
       </div>
 
       {/* Navigation */}
@@ -58,6 +62,7 @@ export default function Sidebar({ collapsed, onToggle }) {
             <NavLink
               key={item.path}
               to={item.path}
+              onClick={handleNavClick}
               className={`flex items-center gap-3 mx-2 px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-150 group
                 ${isActive
                   ? 'bg-teal-dark/15 text-teal-light border-l-2 border-teal-light'
@@ -65,7 +70,7 @@ export default function Sidebar({ collapsed, onToggle }) {
                 }`}
             >
               <Icon size={18} className={`shrink-0 ${isActive ? 'text-teal-light' : 'text-text-muted group-hover:text-text-primary'}`} />
-              {!collapsed && <span className="truncate">{t(item.label)}</span>}
+              <span className={`truncate ${collapsed ? 'hidden group-hover/sidebar:inline' : 'inline'}`}>{t(item.label)}</span>
             </NavLink>
           );
         })}
@@ -76,20 +81,19 @@ export default function Sidebar({ collapsed, onToggle }) {
         <button
           onClick={toggleTheme}
           title={isDark ? "Switch to Light Mode" : "Switch to Dark Mode"}
-          className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-text-secondary hover:bg-surface-hover hover:text-text-primary transition-all duration-150 group cursor-pointer
-            ${collapsed ? 'justify-center mx-0' : 'mx-0'}`}
+          className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium text-text-secondary hover:bg-surface-hover hover:text-text-primary transition-all duration-150 group cursor-pointer mx-0`}
         >
           {isDark ? (
             <Sun size={18} className="text-text-muted group-hover:text-text-primary shrink-0" />
           ) : (
             <Moon size={18} className="text-text-muted group-hover:text-text-primary shrink-0" />
           )}
-          {!collapsed && <span>{isDark ? t('Light Mode') : t('Dark Mode')}</span>}
+          <span className={`${collapsed ? 'hidden group-hover/sidebar:inline' : 'inline'}`}>{isDark ? t('Light Mode') : t('Dark Mode')}</span>
         </button>
 
         <button
           onClick={onToggle}
-          className="mx-0 p-2.5 rounded-lg text-text-muted hover:text-text-primary hover:bg-surface-hover transition-colors flex items-center justify-center cursor-pointer"
+          className={`mx-0 p-2.5 rounded-lg text-text-muted hover:text-text-primary hover:bg-surface-hover transition-colors flex items-center justify-center cursor-pointer ${collapsed ? 'lg:flex hidden' : 'flex'}`}
         >
           {collapsed ? <ChevronRight size={16} /> : <ChevronLeft size={16} />}
         </button>
