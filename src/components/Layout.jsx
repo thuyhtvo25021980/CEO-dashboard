@@ -16,7 +16,7 @@ export default function Layout() {
       )}
 
       {/* Sidebar - hidden on mobile unless toggled */}
-      <div className={`hidden lg:block`}>
+      <div className="hidden lg:block peer">
         <Sidebar collapsed={collapsed} onToggle={() => setCollapsed(!collapsed)} />
       </div>
       <div className={`lg:hidden fixed z-40 transition-transform duration-300 ${mobileOpen ? 'translate-x-0' : '-translate-x-full'}`}>
@@ -24,7 +24,7 @@ export default function Layout() {
       </div>
 
       {/* Main content */}
-      <div className={`transition-all duration-300 ${collapsed ? 'lg:ml-[68px]' : 'lg:ml-[240px]'}`}>
+      <div className={`transition-all duration-300 ${collapsed ? 'lg:ml-[68px] peer-hover:lg:ml-[240px]' : 'lg:ml-[240px]'}`}>
         <Header onMenuToggle={() => setMobileOpen(!mobileOpen)} />
         <GlobalProductFilter />
         <main className="p-2 sm:p-4 lg:p-6">
