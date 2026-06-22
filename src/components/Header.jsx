@@ -161,7 +161,7 @@ export default function Header({ onMenuToggle }) {
             </div>
           )}
           <div className="hidden md:block">
-            <p className="text-sm font-medium text-text-primary leading-tight">{user?.displayName || 'User'}</p>
+            <p className="text-sm font-medium text-text-primary leading-tight">{(user?.displayName || 'User').replace(/Yến Việt|Yen Viet/g, 'Sunext')}</p>
             <p className="text-[10px] text-text-muted">CEO</p>
           </div>
         </div>

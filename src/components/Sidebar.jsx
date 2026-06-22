@@ -5,6 +5,7 @@ import {
   Sun, Moon, Settings
 } from 'lucide-react';
 import { useTheme } from '../contexts/ThemeContext';
+import logoUrl from '../assets/Sunext_logo.jpg';
 
 const navItems = [
   { path: '/', label: 'Executive Overview', icon: LayoutDashboard },
@@ -37,8 +38,8 @@ export default function Sidebar({ collapsed, onToggle }) {
     <aside className={`fixed top-0 left-0 h-screen z-40 bg-surface-card border-r border-border-subtle flex flex-col transition-all duration-300 ${collapsed ? 'w-[68px]' : 'w-[240px]'}`}>
       {/* Logo */}
       <div className="flex items-center gap-3 px-4 h-16 border-b border-border-subtle shrink-0">
-        <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-orange-500 to-amber-500 flex items-center justify-center shrink-0">
-          <span className="text-white font-bold text-sm">SN</span>
+        <div className="w-9 h-9 rounded-lg overflow-hidden flex items-center justify-center shrink-0 border border-border-subtle bg-white">
+          <img src={logoUrl} alt="Sunext" className="w-full h-full object-contain" />
         </div>
         {!collapsed && (
           <div className="overflow-hidden">
