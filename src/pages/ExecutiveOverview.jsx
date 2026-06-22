@@ -205,7 +205,6 @@ export default function ExecutiveOverview() {
       <div className="flex items-center justify-between">
         <div>
           <h1 className="text-xl font-bold text-text-primary">{t('Executive Overview')}</h1>
-          <p className="text-sm text-text-muted mt-0.5">{t('Real-time business health at a glance')}</p>
         </div>
         <div className="flex items-center gap-4">
           <FilterMultiSelect

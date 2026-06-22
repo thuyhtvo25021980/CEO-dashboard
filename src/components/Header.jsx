@@ -110,15 +110,6 @@ export default function Header({ onMenuToggle }) {
                 <option key={y} value={y}>{y}</option>
               ))}
            </select>
-           <button 
-             onClick={() => { 
-                setTimePeriod('Year'); 
-                setTimeValue(timeValue.split('-')[0] || '2026'); 
-             }}
-             className={`text-xs font-bold rounded-md px-2 py-1 transition-colors cursor-pointer ml-1 ${timePeriod === 'Year' ? 'bg-teal-dark text-white' : 'text-text-secondary hover:text-text-primary'}`}
-           >
-             {language === 'vi' ? 'Cả năm' : 'Full Year'}
-           </button>
         </div>
 
         {/* Quarter Dropdown */}
