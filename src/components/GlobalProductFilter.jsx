@@ -75,7 +75,7 @@ const PRODUCT_HIERARCHY = {
       }
     },
     'Porridge (Cháo)': {
-      'Yến Việt': {
+      'Sunext': {
         'Cháo Tổ Yến': {
           'Thịt Bằm': {
             'Gói': ['Cháo Yến Thịt Bằm 50g'],

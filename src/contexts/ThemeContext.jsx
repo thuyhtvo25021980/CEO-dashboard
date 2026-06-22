@@ -26,7 +26,7 @@ const dictionary = {
     'Signed in with Google!': 'Signed in with Google!',
     'Sign in with Google': 'Sign in with Google',
     'Authorized personnel only. All access is logged.': 'Authorized personnel only. All access is logged.',
-    'Yến Việt Executive Intelligence Platform': 'Yến Việt Executive Intelligence Platform',
+    'Sunext Executive Intelligence Platform': 'Sunext Executive Intelligence Platform',
     
     // Executive Overview Page
     'Real-time business health at a glance': 'Real-time business health at a glance',
@@ -186,7 +186,7 @@ const dictionary = {
     'Signed in with Google!': 'Đăng nhập thành công qua Google!',
     'Sign in with Google': 'Đăng nhập bằng Google',
     'Authorized personnel only. All access is logged.': 'Chỉ nhân viên được ủy quyền. Tất cả lượt truy cập được ghi nhật ký.',
-    'Yến Việt Executive Intelligence Platform': 'Hệ thống Quản trị Điều hành Yến Việt',
+    'Sunext Executive Intelligence Platform': 'Hệ thống Quản trị Điều hành Sunext',
     
     // Executive Overview Page
     'Real-time business health at a glance': 'Tổng quan sức khỏe doanh nghiệp thời gian thực',

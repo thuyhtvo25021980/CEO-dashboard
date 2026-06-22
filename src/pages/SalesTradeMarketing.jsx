@@ -195,7 +195,7 @@ export default function SalesTradeMarketing() {
     'East': {
       netSales: 45.2, growth: 12.4, vsTarget: 99.2, coverage: 4200, ASO: 3100, newOutlets: 150,
       npps: [
-        { name: 'NPP Bình Dương (Yến Việt)', revenue: 20.4, target: 19.0, performance: '107%' },
+        { name: 'NPP Bình Dương (Sunext)', revenue: 20.4, target: 19.0, performance: '107%' },
         { name: 'NPP Đồng Nai', revenue: 15.2, target: 16.0, performance: '95%' },
         { name: 'NPP Vũng Tàu', revenue: 9.6, target: 9.0, performance: '106%' }
       ]
@@ -211,8 +211,8 @@ export default function SalesTradeMarketing() {
     'Mekong': {
       netSales: 42.1, growth: 10.2, vsTarget: 95.5, coverage: 4500, ASO: 3200, newOutlets: 120,
       npps: [
-        { name: 'NPP Tiền Giang (Yến Việt)', revenue: 15.2, target: 16.0, performance: '95%' },
-        { name: 'NPP Cần Thơ (Yến Việt)', revenue: 18.5, target: 18.0, performance: '103%' },
+        { name: 'NPP Tiền Giang (Sunext)', revenue: 15.2, target: 16.0, performance: '95%' },
+        { name: 'NPP Cần Thơ (Sunext)', revenue: 18.5, target: 18.0, performance: '103%' },
         { name: 'NPP Bến Tre', revenue: 5.4, target: 6.0, performance: '90%' },
         { name: 'NPP An Giang', revenue: 3.0, target: 3.5, performance: '86%' }
       ]
@@ -222,8 +222,8 @@ export default function SalesTradeMarketing() {
       npps: [
         { name: 'NPP HCM 1', revenue: 35.4, target: 34.0, performance: '104%' },
         { name: 'NPP Hà Nội 1', revenue: 30.1, target: 30.0, performance: '100%' },
-        { name: 'NPP Bình Dương (Yến Việt)', revenue: 20.4, target: 19.0, performance: '107%' },
-        { name: 'NPP Cần Thơ (Yến Việt)', revenue: 18.5, target: 18.0, performance: '103%' }
+        { name: 'NPP Bình Dương (Sunext)', revenue: 20.4, target: 19.0, performance: '107%' },
+        { name: 'NPP Cần Thơ (Sunext)', revenue: 18.5, target: 18.0, performance: '103%' }
       ]
     }
   };
@@ -834,7 +834,7 @@ export default function SalesTradeMarketing() {
               >
                 <option value="all">{language === 'vi' ? 'Tất cả NPP' : 'All NPP'}</option>
                 {/* For mock purpose, flattening GT NPPs or using mock names */}
-                {['NPP Hà Nội 1', 'NPP HCM 1', 'NPP Đà Nẵng', 'NPP Bình Dương (Yến Việt)', 'NPP Cần Thơ'].map(n => (
+                {['NPP Hà Nội 1', 'NPP HCM 1', 'NPP Đà Nẵng', 'NPP Bình Dương (Sunext)', 'NPP Cần Thơ'].map(n => (
                   <option key={n} value={n}>{n}</option>
                 ))}
               </select>

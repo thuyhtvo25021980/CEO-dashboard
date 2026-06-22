@@ -21,7 +21,7 @@ export default function Marketing() {
 
   // Detailed Brand KPIs Mock Data
   const brandMetrics = [
-    { name: 'Yến Việt', awareness: '62.5%', share: '18.5%', sentiment: '82%', roi: '4.2x' },
+    { name: 'Sunext', awareness: '62.5%', share: '18.5%', sentiment: '82%', roi: '4.2x' },
     { name: 'Khánh Hòa', awareness: '78.2%', share: '25.3%', sentiment: '74%', roi: '3.1x' },
     { name: 'Sanest', awareness: '58.0%', share: '15.2%', sentiment: '79%', roi: '3.5x' },
     { name: 'NutriNest', awareness: '42.1%', share: '8.5%', sentiment: '85%', roi: '5.2x' }

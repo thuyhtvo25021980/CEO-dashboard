@@ -34,7 +34,7 @@ export function AuthProvider({ children }) {
     const isDemo = import.meta.env.VITE_FIREBASE_API_KEY === 'demo-api-key' || !import.meta.env.VITE_FIREBASE_API_KEY;
     const mockUser = {
       uid: 'mock-user-id-123',
-      displayName: 'Yến Việt Executive (Demo)',
+      displayName: 'Sunext Executive (Demo)',
       email: 'ceo@yenviet.com.vn',
       photoURL: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80',
     };
