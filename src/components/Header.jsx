@@ -22,29 +22,70 @@ export default function Header({ onMenuToggle }) {
 
 
   return (
-    <header className="h-16 bg-surface-card border-b border-border-subtle flex items-center justify-between px-4 lg:px-6 shrink-0 sticky top-0 z-30">
-      {/* Left: Menu + Search */}
-      <div className="flex items-center gap-3 flex-1">
-        <button onClick={onMenuToggle} className="lg:hidden p-2 rounded-lg text-text-muted hover:text-text-primary hover:bg-surface-hover">
-          <Menu size={20} />
-        </button>
-        <div className="relative max-w-xs hidden sm:block flex-1">
-          <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-text-muted" />
-          <input
-            type="text"
-            placeholder={t('Search KPIs...')}
-            value={searchQuery}
-            onChange={(e) => setSearchQuery(e.target.value)}
-            className="w-full pl-10 pr-4 py-2 bg-surface rounded-lg border border-border-subtle text-sm text-text-primary placeholder-text-muted focus:outline-none focus:border-teal-dark focus:ring-1 focus:ring-teal-dark/30 transition-all"
-          />
+    <header className="min-h-[4rem] h-auto md:h-16 bg-surface-card border-b border-border-subtle flex flex-col md:flex-row md:items-center justify-between px-4 lg:px-6 py-2 md:py-0 shrink-0 sticky top-0 z-30 gap-2">
+      {/* Top row on Mobile: Logo/Menu & Right actions */}
+      <div className="flex items-center justify-between w-full md:w-auto md:flex-1 gap-2">
+        {/* Left: Menu + Search */}
+        <div className="flex items-center gap-3 flex-1">
+          <button onClick={onMenuToggle} className="lg:hidden p-2 rounded-lg text-text-muted hover:text-text-primary hover:bg-surface-hover shrink-0">
+            <Menu size={20} />
+          </button>
+          <div className="relative max-w-xs hidden sm:block flex-1">
+            <Search size={16} className="absolute left-3 top-1/2 -translate-y-1/2 text-text-muted" />
+            <input
+              type="text"
+              placeholder={t('Search KPIs...')}
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="w-full pl-10 pr-4 py-2 bg-surface rounded-lg border border-border-subtle text-sm text-text-primary placeholder-text-muted focus:outline-none focus:border-teal-dark focus:ring-1 focus:ring-teal-dark/30 transition-all"
+            />
+          </div>
+        </div>
+
+        {/* Right: Language + Notifications + User */}
+        <div className="flex items-center gap-2 shrink-0">
+          {/* Language Selector */}
+          <button
+            onClick={() => setLanguage(language === 'vi' ? 'en' : 'vi')}
+            className="px-2 py-1 text-xs font-bold bg-surface border border-border-subtle rounded-lg text-text-primary hover:bg-surface-hover cursor-pointer"
+          >
+            {language === 'vi' ? 'EN' : 'VI'}
+          </button>
+
+          <button className="relative p-2 rounded-lg text-text-muted hover:text-text-primary hover:bg-surface-hover transition-colors">
+            <Bell size={18} />
+            <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-alert rounded-full" />
+          </button>
+
+          <div className="flex items-center gap-2 ml-1 pl-2 border-l border-border-subtle">
+            {user?.photoURL ? (
+              <img src={user.photoURL} alt="" className="w-8 h-8 rounded-full" referrerPolicy="no-referrer" />
+            ) : (
+              <div className="w-8 h-8 rounded-full bg-teal-dark flex items-center justify-center text-white text-xs font-bold shrink-0">
+                {user?.displayName?.[0] || 'U'}
+              </div>
+            )}
+            <div className="hidden md:block">
+              <p className="text-sm font-medium text-text-primary leading-tight">{(user?.displayName || 'User').replace(/Yến Việt|Yen Viet/g, 'Sunext')}</p>
+              <p className="text-[10px] text-text-muted">CEO</p>
+            </div>
+          </div>
+
+          <button
+            onClick={signOut}
+            className="p-2 rounded-lg text-text-muted hover:text-red-alert hover:bg-red-alert/10 transition-colors cursor-pointer shrink-0"
+            title="Sign Out"
+          >
+            <LogOut size={16} />
+          </button>
         </div>
       </div>
 
-      {/* Center: Time Direct Dropdowns */}
-      <div className="flex items-center gap-2 mx-2">
+      {/* Bottom row on Mobile: Time Direct Dropdowns */}
+      <div className="flex flex-wrap items-center gap-2 w-full md:w-auto justify-start md:justify-center shrink-0">
         
         {/* Year Dropdown (Moved to left for logical flow Year -> Quarter -> Month) */}
-        <div className="flex items-center gap-1 bg-surface border border-border-subtle rounded-lg p-1">
+        <div className="flex items-center gap-1 bg-surface border border-border-subtle rounded-lg p-1 shrink-0">
            <span className="text-xs font-semibold text-text-muted px-1 hidden sm:inline">{t('Year')}:</span>
            <select 
              value={
@@ -135,44 +176,6 @@ export default function Header({ onMenuToggle }) {
           />
         )}
 
-      </div>
-
-      {/* Right: Language + Notifications + User */}
-      <div className="flex items-center gap-2">
-        {/* Language Selector */}
-        <button
-          onClick={() => setLanguage(language === 'vi' ? 'en' : 'vi')}
-          className="px-2 py-1 text-xs font-bold bg-surface border border-border-subtle rounded-lg text-text-primary hover:bg-surface-hover cursor-pointer"
-        >
-          {language === 'vi' ? 'EN' : 'VI'}
-        </button>
-
-        <button className="relative p-2 rounded-lg text-text-muted hover:text-text-primary hover:bg-surface-hover transition-colors">
-          <Bell size={18} />
-          <span className="absolute top-1.5 right-1.5 w-2 h-2 bg-red-alert rounded-full" />
-        </button>
-
-        <div className="hidden sm:flex items-center gap-2 ml-2 pl-3 border-l border-border-subtle">
-          {user?.photoURL ? (
-            <img src={user.photoURL} alt="" className="w-8 h-8 rounded-full" referrerPolicy="no-referrer" />
-          ) : (
-            <div className="w-8 h-8 rounded-full bg-teal-dark flex items-center justify-center text-white text-xs font-bold">
-              {user?.displayName?.[0] || 'U'}
-            </div>
-          )}
-          <div className="hidden md:block">
-            <p className="text-sm font-medium text-text-primary leading-tight">{(user?.displayName || 'User').replace(/Yến Việt|Yen Viet/g, 'Sunext')}</p>
-            <p className="text-[10px] text-text-muted">CEO</p>
-          </div>
-        </div>
-
-        <button
-          onClick={signOut}
-          className="p-2 rounded-lg text-text-muted hover:text-red-alert hover:bg-red-alert/10 transition-colors cursor-pointer"
-          title="Sign Out"
-        >
-          <LogOut size={16} />
-        </button>
       </div>
     </header>
   );

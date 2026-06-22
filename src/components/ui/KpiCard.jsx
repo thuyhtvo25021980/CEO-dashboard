@@ -5,13 +5,13 @@ export default function KpiCard({ label, value, unit, change, trend, status, cla
   const statusBorder = status === 'warning' ? 'border-l-red-alert' : status === 'good' ? 'border-l-positive' : 'border-l-teal-dark';
 
   return (
-    <div className={`bg-surface-card rounded-xl p-5 border border-border-subtle border-l-4 ${statusBorder} hover:bg-surface-hover transition-all duration-200 ${className}`}>
-      <p className="text-text-secondary text-xs font-medium uppercase tracking-wider mb-2">{label}</p>
+    <div className={`bg-surface-card rounded-xl p-3 sm:p-5 border border-border-subtle border-l-4 ${statusBorder} hover:bg-surface-hover transition-all duration-200 ${className}`}>
+      <p className="text-text-secondary text-[10px] sm:text-xs font-medium uppercase tracking-wider mb-2">{label}</p>
       <div className="flex items-end gap-2">
-        <span className="text-2xl font-bold text-text-primary">
+        <span className="text-xl sm:text-2xl font-bold text-text-primary">
           {typeof value === 'number' ? value.toLocaleString() : value}
         </span>
-        {unit && <span className="text-text-muted text-sm mb-0.5">{unit}</span>}
+        {unit && <span className="text-text-muted text-xs sm:text-sm mb-0.5">{unit}</span>}
       </div>
       {change !== undefined ? (
         <div className={`flex items-center gap-1 mt-2 text-sm ${trendColor}`}>

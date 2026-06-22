@@ -210,8 +210,8 @@ export default function GlobalProductFilter() {
   };
 
   return (
-    <div className="bg-surface border-b border-border-subtle px-4 py-2 flex flex-wrap items-center gap-3 shrink-0">
-      <div className="flex items-center gap-1.5 text-text-muted shrink-0 mr-1">
+    <div className="bg-surface border-b border-border-subtle px-2 py-1.5 sm:px-4 sm:py-2 flex flex-wrap items-center gap-2 sm:gap-3 shrink-0">
+      <div className="flex items-center gap-1.5 text-text-muted shrink-0 mr-0.5 sm:mr-1">
         <Filter size={14} />
         <span className="text-xs font-semibold uppercase">{language === 'vi' ? 'Bộ lọc SP' : 'Product'}</span>
       </div>

@@ -27,7 +27,7 @@ export default function Layout() {
       <div className={`transition-all duration-300 ${collapsed ? 'lg:ml-[68px]' : 'lg:ml-[240px]'}`}>
         <Header onMenuToggle={() => setMobileOpen(!mobileOpen)} />
         <GlobalProductFilter />
-        <main className="p-4 lg:p-6">
+        <main className="p-2 sm:p-4 lg:p-6">
           <Outlet />
         </main>
       </div>
