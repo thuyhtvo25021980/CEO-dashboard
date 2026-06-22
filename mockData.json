@@ -1,0 +1,392 @@
+{
+  "executiveOverview": {
+    "kpis": [
+      { "key": "ytd_revenue", "label": "YTD Revenue", "value": 285.4, "unit": "B VND", "change": 12.3, "trend": "up", "status": "success" },
+      { "key": "yoy_growth", "label": "YoY Growth", "value": 12.3, "unit": "%", "change": 2.1, "trend": "up", "status": "success" },
+      { "key": "gross_margin", "label": "Gross Margin", "value": 42.8, "unit": "%", "change": -1.2, "trend": "down", "status": "warning" },
+      { "key": "net_profit", "label": "Net Profit", "value": 38.6, "unit": "B VND", "change": 8.5, "trend": "up", "status": "success" },
+      { "key": "inventory_value", "label": "Inventory Value", "value": 45.2, "unit": "B VND", "change": 5.3, "trend": "up", "status": "info" },
+      { "key": "alerts", "label": "Active Alerts", "value": 5, "unit": "", "change": 2, "trend": "up", "status": "danger" }
+    ],
+    "revenueTrend": [
+      { "month": "Jan", "value": 21450 },
+      { "month": "Feb", "value": 23100 },
+      { "month": "Mar", "value": 22800 },
+      { "month": "Apr", "value": 24500 },
+      { "month": "May", "value": 25100 },
+      { "month": "Jun", "value": 26400 },
+      { "month": "Jul", "value": 25800 },
+      { "month": "Aug", "value": 27200 },
+      { "month": "Sep", "value": 28100 },
+      { "month": "Oct", "value": 29000 },
+      { "month": "Nov", "value": 30500 },
+      { "month": "Dec", "value": 32000 }
+    ],
+    "revenueByChannel": [
+      { "name": "GT", "value": 35, "color": "#4BB8FA" },
+      { "name": "MT", "value": 28, "color": "#24B1B1" },
+      { "name": "E-Commerce", "value": 18, "color": "#9FA1FF" },
+      { "name": "On-premise", "value": 12, "color": "#E89951" },
+      { "name": "Away from Home", "value": 7, "color": "#F43F5E" }
+    ],
+    "monthlyGrowth": [
+      { "month": "Jan", "actual": 11.2, "target": 12.0 },
+      { "month": "Feb", "actual": 12.5, "target": 12.0 },
+      { "month": "Mar", "actual": 11.8, "target": 12.5 },
+      { "month": "Apr", "actual": 13.2, "target": 13.0 },
+      { "month": "May", "actual": 13.8, "target": 13.5 },
+      { "month": "Jun", "actual": 14.5, "target": 14.0 },
+      { "month": "Jul", "actual": 12.1, "target": 14.0 },
+      { "month": "Aug", "actual": 14.8, "target": 14.5 },
+      { "month": "Sep", "actual": 15.2, "target": 15.0 },
+      { "month": "Oct", "actual": 15.8, "target": 15.0 },
+      { "month": "Nov", "actual": 16.5, "target": 16.0 },
+      { "month": "Dec", "actual": 17.2, "target": 16.5 }
+    ],
+    "alerts": [
+      { "id": "a1", "level": "red", "message": "GT Channel revenue dropped 15% vs LY in Mekong Delta", "dept": "Sales", "time": "2h ago" },
+      { "id": "a2", "level": "orange", "message": "Near-expiry inventory value exceeds 2B VND threshold", "dept": "Supply Chain", "time": "5h ago" },
+      { "id": "a3", "level": "yellow", "message": "E-Commerce CVR below 2% for 3 consecutive weeks", "dept": "Marketing", "time": "1d ago" },
+      { "id": "a4", "level": "red", "message": "HACCP certification renewal due in 30 days", "dept": "Legal", "time": "2d ago" },
+      { "id": "a5", "level": "orange", "message": "Supplier lead time increased to 14 days (target: 10)", "dept": "Procurement", "time": "3d ago" }
+    ]
+  },
+  "salesTradeMarketing": {
+    "overview": {
+      "totalRevenue": 285.4,
+      "vsTarget": 96.2,
+      "vsLY": 112.3,
+      "byChannel": [
+        { "name": "GT", "revenue": 99.9, "target": 105.0, "ly": 88.2, "margin": 38.5 },
+        { "name": "MT", "revenue": 79.9, "target": 82.0, "ly": 72.1, "margin": 35.2 },
+        { "name": "E-Commerce", "revenue": 51.4, "target": 48.0, "ly": 39.8, "margin": 42.1 },
+        { "name": "On-premise", "revenue": 34.2, "target": 35.0, "ly": 30.5, "margin": 44.8 },
+        { "name": "Away from Home", "revenue": 20.0, "target": 22.0, "ly": 18.2, "margin": 36.3 }
+      ],
+      "byArea": [
+        { "name": "HCM", "revenue": 85.6, "vsTarget": 98, "vsLY": 115 },
+        { "name": "Hanoi", "revenue": 62.3, "vsTarget": 94, "vsLY": 108 },
+        { "name": "Mekong Delta", "revenue": 42.1, "vsTarget": 88, "vsLY": 102 },
+        { "name": "Central", "revenue": 38.8, "vsTarget": 97, "vsLY": 118 },
+        { "name": "Central Highlands", "revenue": 28.4, "vsTarget": 92, "vsLY": 110 },
+        { "name": "Others", "revenue": 28.2, "vsTarget": 95, "vsLY": 107 }
+      ],
+      "topSKUs": [
+        { "name": "Tổ Yến Sào Tinh Chế 100g", "revenue": 42.5, "growth": 18.2, "margin": 52.3 },
+        { "name": "Nước Yến Chưng Đường Phèn 6x70ml", "revenue": 35.8, "growth": 24.5, "margin": 38.7 },
+        { "name": "Cháo Yến Nest IQ 200ml", "revenue": 28.3, "growth": 32.1, "margin": 41.2 },
+        { "name": "Hộp Quà Yến Premium", "revenue": 22.1, "growth": -5.3, "margin": 55.8 },
+        { "name": "Yến Chưng Collagen 70ml", "revenue": 18.7, "growth": 45.6, "margin": 44.1 }
+      ]
+    },
+    "gt": {
+      "netSales": 99.9, "growth": 13.3, "vsTarget": 95.1,
+      "coverage": 12500, "aso": 8750, "skuPerBill": 3.2, "billPerDay": 185,
+      "marketShare": 18.5, "nd": 72.3, "wd": 68.1, "newOutlet": 342,
+      "mustSellSKU": 92.5, "visitPerDay": 12.8, "strikeRate": 68.5,
+      "channelContribution": [
+        { "area": "HCM", "contribution": 32 },
+        { "area": "Hanoi", "contribution": 22 },
+        { "area": "Mekong Delta", "contribution": 18 },
+        { "area": "Central", "contribution": 15 },
+        { "area": "Others", "contribution": 13 }
+      ]
+    },
+    "mt": {
+      "netSales": 79.9, "growth": 10.8, "vsTarget": 97.4,
+      "marketShare": 22.3, "osa": 94.2, "sos": 18.5,
+      "offShelfDisplay": { "ge": 125, "ss": 48, "coc": 32 },
+      "coreBrandGrowth": 12.5, "npdGrowth": 35.2,
+      "sambc": 88.5, "otif": 92.1, "highMarginSKUGrowth": 15.3,
+      "channelContribution": [
+        { "account": "Big C / Go!", "contribution": 28 },
+        { "account": "Co.opmart", "contribution": 22 },
+        { "account": "WinMart", "contribution": 18 },
+        { "account": "Lotte Mart", "contribution": 12 },
+        { "account": "Others", "contribution": 20 }
+      ]
+    },
+    "ecommerce": {
+      "netSales": 51.4, "growth": 29.1, "vsTarget": 107.1,
+      "marketShare": 15.2, "shareOfSearch": 22.8,
+      "penetration": 4.2, "pageView": 1250000, "lead": 42500,
+      "cvr": 3.8, "addToCart": 12.5, "cartAbandon": 68.2,
+      "orders": 47500, "basketSize": 2.3, "repurchaseRate": 28.5,
+      "aov": 1082000, "upt": 2.1, "crossSellRate": 15.3,
+      "newBuyer": 18500, "returnBuyer": 29000, "osa": 96.5,
+      "oos": 3.5, "searchRanking": 2.1, "reviewScore": 4.7,
+      "adSpend": 2.8, "adCVR": 4.2, "impression": 85000000,
+      "ctr": 2.8, "cpc": 3200, "cpm": 42000, "roas": 18.4,
+      "cac": 125000, "cts": 45000, "logisticCostPerOrder": 32000,
+      "byPlatform": [
+        { "name": "Shopee", "revenue": 22.1, "share": 43 },
+        { "name": "TikTok Shop", "revenue": 14.8, "share": 29 },
+        { "name": "Lazada", "revenue": 8.2, "share": 16 },
+        { "name": "Website", "revenue": 4.1, "share": 8 },
+        { "name": "Others", "revenue": 2.2, "share": 4 }
+      ]
+    },
+    "tradeMkt": {
+      "netSales": 285.4, "growth": 12.3, "vsTarget": 96.2,
+      "posmCount": 4500, "displayCount": 1280,
+      "displayAuditScore": 85.3, "displayPayment": 3.2,
+      "perfectStoreCompliance": 78.5
+    }
+  },
+  "marketing": {
+    "netSales": 285.4, "growth": 12.3, "vsTarget": 96.2,
+    "marketShareByBrand": [
+      { "brand": "Yến Việt", "share": 18.5, "change": 1.2 },
+      { "brand": "Khánh Hòa", "share": 25.3, "change": -0.8 },
+      { "brand": "Sanest", "share": 15.2, "change": 0.3 },
+      { "brand": "NutriNest", "share": 8.5, "change": 2.1 },
+      { "brand": "Others", "share": 32.5, "change": -2.8 }
+    ],
+    "brandAwareness": 62.5, "tomAwareness": 18.3,
+    "brandEquity": 7.8, "brandSentiment": 78.5,
+    "brandPenetration": 32.1, "brandPowerIndex": 72.8,
+    "marketingROI": 4.2, "cac": 125000, "clv": 8500000,
+    "sov": 22.3, "sos": 18.8,
+    "campaignPerformance": [
+      { "name": "Tết 2026 Gift Set", "spend": 2.5, "revenue": 12.8, "roi": 5.12 },
+      { "name": "Nest IQ Launch", "spend": 1.8, "revenue": 6.2, "roi": 3.44 },
+      { "name": "Mother Day Promo", "spend": 0.8, "revenue": 3.5, "roi": 4.38 },
+      { "name": "Summer Health", "spend": 1.2, "revenue": 4.1, "roi": 3.42 }
+    ],
+    "sentimentTrend": [
+      { "month": "Jan", "positive": 75, "negative": 10, "neutral": 15 },
+      { "month": "Feb", "positive": 78, "negative": 8, "neutral": 14 },
+      { "month": "Mar", "positive": 76, "negative": 9, "neutral": 15 },
+      { "month": "Apr", "positive": 80, "negative": 7, "neutral": 13 },
+      { "month": "May", "positive": 82, "negative": 6, "neutral": 12 },
+      { "month": "Jun", "positive": 85, "negative": 5, "neutral": 10 },
+      { "month": "Jul", "positive": 81, "negative": 8, "neutral": 11 },
+      { "month": "Aug", "positive": 83, "negative": 7, "neutral": 10 },
+      { "month": "Sep", "positive": 84, "negative": 6, "neutral": 10 },
+      { "month": "Oct", "positive": 85, "negative": 5, "neutral": 10 },
+      { "month": "Nov", "positive": 86, "negative": 5, "neutral": 9 },
+      { "month": "Dec", "positive": 88, "negative": 4, "neutral": 8 }
+    ]
+  },
+  "finance": {
+    "netSales": 285.4,
+    "grossMargin": 42.8, "netMargin": 13.5,
+    "grossProfit": 122.2, "netProfit": 38.6,
+    "ebit": 42.5, "ebitda": 52.8,
+    "operatingCashFlow": 35.2, "cashConversionCycle": 45,
+    "ar": 28.5, "ap": 22.3,
+    "marginByCategory": [
+      { "category": "Tổ Yến", "gross": 55.2, "net": 22.5 },
+      { "category": "Yến Chưng", "gross": 42.3, "net": 15.8 },
+      { "category": "Cháo Yến", "gross": 38.5, "net": 12.1 },
+      { "category": "Nước Yến", "gross": 35.8, "net": 10.5 },
+      { "category": "Hộp Quà", "gross": 48.2, "net": 18.3 }
+    ],
+    "ebitByChannel": [
+      { "channel": "GT", "ebit": 15.2, "contribution": 35.8 },
+      { "channel": "MT", "ebit": 10.8, "contribution": 25.4 },
+      { "channel": "E-Commerce", "ebit": 8.5, "contribution": 20.0 },
+      { "channel": "On-premise", "ebit": 5.2, "contribution": 12.2 },
+      { "channel": "Away from Home", "ebit": 2.8, "contribution": 6.6 }
+    ],
+    "waterfall": [
+      { "name": "Revenue", "value": 285.4 },
+      { "name": "COGS", "value": -163.2 },
+      { "name": "Gross Profit", "value": 122.2 },
+      { "name": "OpEx", "value": -79.7 },
+      { "name": "EBIT", "value": 42.5 },
+      { "name": "Tax & Others", "value": -3.9 },
+      { "name": "Net Profit", "value": 38.6 }
+    ],
+    "cashFlowTrend": [
+      { "month": "Jan", "value": 24.5 },
+      { "month": "Feb", "value": 26.8 },
+      { "month": "Mar", "value": 28.2 },
+      { "month": "Apr", "value": 31.5 },
+      { "month": "May", "value": 30.2 },
+      { "month": "Jun", "value": 34.8 },
+      { "month": "Jul", "value": 32.1 },
+      { "month": "Aug", "value": 35.5 },
+      { "month": "Sep", "value": 38.2 },
+      { "month": "Oct", "value": 40.1 },
+      { "month": "Nov", "value": 42.5 },
+      { "month": "Dec", "value": 45.2 }
+    ]
+  },
+  "supplyChain": {
+    "forecastAccuracy": 82.5, "forecastError": 17.5,
+    "nearExpiryPct": 4.8, "nearExpiryValue": 2.16,
+    "slowMovingValue": 5.3, "slowMovingPct": 11.7,
+    "otd": 91.2, "qualityDefectRate": 0.8, "complaintRate": 1.2,
+    "inventoryByWarehouse": [
+      { "warehouse": "Phan Rang Factory", "value": 18.5, "nearExpiry": 1.2, "slowMoving": 2.1 },
+      { "warehouse": "HCM Distribution", "value": 12.3, "nearExpiry": 0.5, "slowMoving": 1.5 },
+      { "warehouse": "Hanoi Distribution", "value": 8.2, "nearExpiry": 0.3, "slowMoving": 0.8 },
+      { "warehouse": "Central Hub", "value": 6.2, "nearExpiry": 0.16, "slowMoving": 0.9 }
+    ],
+    "forecastTrend": [
+      { "month": "Jan", "accuracy": 78, "target": 85 },
+      { "month": "Feb", "accuracy": 80, "target": 85 },
+      { "month": "Mar", "accuracy": 82, "target": 85 },
+      { "month": "Apr", "accuracy": 81, "target": 85 },
+      { "month": "May", "accuracy": 85, "target": 85 },
+      { "month": "Jun", "accuracy": 87, "target": 85 },
+      { "month": "Jul", "accuracy": 83, "target": 85 },
+      { "month": "Aug", "accuracy": 86, "target": 85 },
+      { "month": "Sep", "accuracy": 89, "target": 85 },
+      { "month": "Oct", "accuracy": 91, "target": 85 },
+      { "month": "Nov", "accuracy": 90, "target": 85 },
+      { "month": "Dec", "accuracy": 92, "target": 85 }
+    ],
+    "qualityAlerts": [
+      { "id": "q1", "level": "red", "message": "Batch YV-2026-0542: Moisture content exceeds spec", "product": "Tổ Yến 100g", "time": "4h ago" },
+      { "id": "q2", "level": "orange", "message": "15 SKUs approaching 90-day expiry threshold", "product": "Multiple", "time": "1d ago" },
+      { "id": "q3", "level": "yellow", "message": "Delivery delay from supplier NV-003 (2 days)", "product": "Raw nest", "time": "2d ago" }
+    ]
+  },
+  "procurement": {
+    "costSaving": 3.8, "spendReductionPerBuyer": 12.5,
+    "ppv": -2.3, "materialPriceChange": 5.8,
+    "supplierQualityScore": 88.2, "leadTime": 12,
+    "otif": 89.5, "supplierDefectRate": 1.5,
+    "paymentTermImprovement": 8, "procurementROI": 6.2,
+    "poAccuracy": 94.5, "totalSpend": 163.2,
+    "supplierScorecard": [
+      { "supplier": "NV Farm Phan Rang", "quality": 95, "delivery": 92, "price": 85, "overall": 91 },
+      { "supplier": "Khánh Hòa Nest Co.", "quality": 88, "delivery": 85, "price": 90, "overall": 88 },
+      { "supplier": "Packaging Solutions", "quality": 92, "delivery": 95, "price": 78, "overall": 88 },
+      { "supplier": "Sugar & Ingredients", "quality": 85, "delivery": 88, "price": 92, "overall": 88 }
+    ],
+    "costTrend": [
+      { "month": "Jan", "actual": 13.2, "budget": 14.5 },
+      { "month": "Feb", "actual": 13.8, "budget": 14.5 },
+      { "month": "Mar", "actual": 14.1, "budget": 14.5 },
+      { "month": "Apr", "actual": 14.2, "budget": 14.5 },
+      { "month": "May", "actual": 14.6, "budget": 14.5 },
+      { "month": "Jun", "actual": 15.1, "budget": 14.5 },
+      { "month": "Jul", "actual": 14.8, "budget": 14.5 },
+      { "month": "Aug", "actual": 14.3, "budget": 14.5 },
+      { "month": "Sep", "actual": 13.9, "budget": 14.5 },
+      { "month": "Oct", "actual": 13.5, "budget": 14.5 },
+      { "month": "Nov", "actual": 13.1, "budget": 14.5 },
+      { "month": "Dec", "actual": 12.8, "budget": 14.5 }
+    ],
+    "categorySpend": [
+      { "category": "Raw Bird Nest", "spend": 98.5, "pct": 60.4 },
+      { "category": "Packaging", "spend": 24.5, "pct": 15.0 },
+      { "category": "Sugar & Ingredients", "spend": 18.2, "pct": 11.2 },
+      { "category": "Logistics", "spend": 12.8, "pct": 7.8 },
+      { "category": "Others", "spend": 9.2, "pct": 5.6 }
+    ]
+  },
+  "humanResources": {
+    "headcount": 856, "budget": 880, "turnoverRate": 12.5,
+    "timeToFill": 28, "costPerHire": 8500000,
+    "trainingSpend": 2.8, "courses": 42,
+    "laborCostRatio": 18.5, "visitAdherence": 82.3,
+    "byDepartment": [
+      { "dept": "Sales", "count": 320, "turnover": 15.2, "target": 330 },
+      { "dept": "Manufacturing", "count": 185, "turnover": 8.5, "target": 190 },
+      { "dept": "Marketing", "count": 45, "turnover": 10.2, "target": 48 },
+      { "dept": "Supply Chain", "count": 68, "turnover": 7.8, "target": 70 },
+      { "dept": "Finance", "count": 32, "turnover": 5.5, "target": 32 },
+      { "dept": "HR & Admin", "count": 28, "turnover": 6.2, "target": 28 },
+      { "dept": "QA/QC", "count": 42, "turnover": 4.8, "target": 45 },
+      { "dept": "R&D", "count": 18, "turnover": 3.2, "target": 20 },
+      { "dept": "IT", "count": 15, "turnover": 8.0, "target": 15 },
+      { "dept": "Legal", "count": 8, "turnover": 2.5, "target": 8 },
+      { "dept": "Others", "count": 95, "turnover": 11.0, "target": 94 }
+    ],
+    "headcountTrend": [
+      { "month": "Jan", "actual": 832, "budget": 880 },
+      { "month": "Feb", "actual": 838, "budget": 880 },
+      { "month": "Mar", "actual": 842, "budget": 880 },
+      { "month": "Apr", "actual": 840, "budget": 880 },
+      { "month": "May", "actual": 846, "budget": 880 },
+      { "month": "Jun", "actual": 851, "budget": 880 },
+      { "month": "Jul", "actual": 848, "budget": 880 },
+      { "month": "Aug", "actual": 850, "budget": 880 },
+      { "month": "Sep", "actual": 853, "budget": 880 },
+      { "month": "Oct", "actual": 856, "budget": 880 },
+      { "month": "Nov", "actual": 854, "budget": 880 },
+      { "month": "Dec", "actual": 856, "budget": 880 }
+    ]
+  },
+  "legalAffairs": {
+    "certifications": [
+      { "name": "HACCP Codex 2020", "status": "active", "expiryDate": "2027-03-15", "daysUntilExpiry": 285, "risk": "low" },
+      { "name": "FDA Registration", "status": "active", "expiryDate": "2026-12-01", "daysUntilExpiry": 181, "risk": "medium" },
+      { "name": "YV-PureNest Standard", "status": "active", "expiryDate": "2027-06-30", "daysUntilExpiry": 392, "risk": "low" },
+      { "name": "ISO 22000", "status": "pending", "expiryDate": "2026-09-15", "daysUntilExpiry": 104, "risk": "high" }
+    ],
+    "legalRiskCount": 3, "counterfeitWarnings": 5,
+    "foodSafetyCompliance": 96.8,
+    "riskBreakdown": [
+      { "type": "Certification Expiry", "count": 1, "severity": "high" },
+      { "type": "Counterfeit Reports", "count": 5, "severity": "medium" },
+      { "type": "Label Compliance", "count": 2, "severity": "low" },
+      { "type": "Trademark Issues", "count": 1, "severity": "medium" }
+    ],
+    "complianceTrend": [
+      { "month": "Jan", "score": 94.2 },
+      { "month": "Feb", "score": 94.8 },
+      { "month": "Mar", "score": 95.1 },
+      { "month": "Apr", "score": 94.9 },
+      { "month": "May", "score": 95.6 },
+      { "month": "Jun", "score": 96.2 },
+      { "month": "Jul", "score": 95.8 },
+      { "month": "Aug", "score": 96.0 },
+      { "month": "Sep", "score": 96.4 },
+      { "month": "Oct", "score": 96.8 },
+      { "month": "Nov", "score": 96.6 },
+      { "month": "Dec", "score": 96.8 }
+    ]
+  },
+  "productionOperation": {
+    "kpis": [
+      { "key": "production_adherence", "label": "Production Adherence", "value": 94.5, "unit": "%", "change": 1.2, "trend": "up", "status": "success" },
+      { "key": "labor_productivity", "label": "Labor Productivity", "value": 12.5, "unit": "cases/hr", "change": 0.8, "trend": "up", "status": "success" },
+      { "key": "waste_rate", "label": "Waste Rate", "value": 1.8, "unit": "%", "change": -0.2, "trend": "down", "status": "success" },
+      { "key": "line_efficiency", "label": "Line Efficiency", "value": 88.5, "unit": "%", "change": 2.3, "trend": "up", "status": "success" },
+      { "key": "picking_accuracy", "label": "Picking Accuracy", "value": 99.2, "unit": "%", "change": 0.1, "trend": "up", "status": "success" },
+      { "key": "cost_per_case", "label": "Cost per Case", "value": 12500, "unit": "VND", "change": -150, "trend": "down", "status": "success" },
+      { "key": "inventory_accuracy", "label": "Inventory Accuracy", "value": 99.8, "unit": "%", "change": 0.05, "trend": "up", "status": "success" },
+      { "key": "space_utilization", "label": "Space Utilization", "value": 85.0, "unit": "%", "change": 3.5, "trend": "up", "status": "info" },
+      { "key": "shrinkage", "label": "Shrinkage", "value": 0.15, "unit": "%", "change": -0.02, "trend": "down", "status": "success" }
+    ],
+    "productionTrend": [
+      { "month": "Jan", "actual": 92.5, "target": 94.0 },
+      { "month": "Feb", "actual": 93.1, "target": 94.0 },
+      { "month": "Mar", "actual": 94.2, "target": 94.0 },
+      { "month": "Apr", "actual": 93.8, "target": 94.0 },
+      { "month": "May", "actual": 94.5, "target": 94.0 },
+      { "month": "Jun", "actual": 95.2, "target": 94.0 },
+      { "month": "Jul", "actual": 93.9, "target": 94.0 },
+      { "month": "Aug", "actual": 94.7, "target": 94.0 },
+      { "month": "Sep", "actual": 95.1, "target": 94.0 },
+      { "month": "Oct", "actual": 95.5, "target": 94.0 },
+      { "month": "Nov", "actual": 95.2, "target": 94.0 },
+      { "month": "Dec", "actual": 95.8, "target": 94.0 }
+    ],
+    "wasteByCategory": [
+      { "name": "Raw Bird Nest", "value": 1.2 },
+      { "name": "Packaging Material", "value": 2.5 },
+      { "name": "Ingredients", "value": 1.5 },
+      { "name": "Finished Goods", "value": 0.8 }
+    ],
+    "laborProductivityTrend": [
+      { "month": "Jan", "value": 11.8 },
+      { "month": "Feb", "value": 12.0 },
+      { "month": "Mar", "value": 12.1 },
+      { "month": "Apr", "value": 12.2 },
+      { "month": "May", "value": 12.4 },
+      { "month": "Jun", "value": 12.5 },
+      { "month": "Jul", "value": 12.3 },
+      { "month": "Aug", "value": 12.5 },
+      { "month": "Sep", "value": 12.6 },
+      { "month": "Oct", "value": 12.8 },
+      { "month": "Nov", "value": 12.7 },
+      { "month": "Dec", "value": 12.9 }
+    ]
+  }
+}
