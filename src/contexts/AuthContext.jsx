@@ -30,13 +30,28 @@ export function AuthProvider({ children }) {
     return unsubscribe;
   }, []);
 
-  const signIn = async () => {
+  const signIn = async (role = 'CEO') => {
     const isDemo = import.meta.env.VITE_FIREBASE_API_KEY === 'demo-api-key' || !import.meta.env.VITE_FIREBASE_API_KEY;
+    
+    let displayName = 'Sunext Executive (Demo)';
+    let email = 'ceo@sunext.com.vn';
+    let photoURL = 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80';
+
+    if (role === 'CFO') {
+      displayName = 'Sunext CFO (Demo)';
+      email = 'cfo@sunext.com.vn';
+      photoURL = 'https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80';
+    } else if (role === 'Sales Director') {
+      displayName = 'Sunext Sales Director (Demo)';
+      email = 'sales@sunext.com.vn';
+      photoURL = 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80';
+    }
+
     const mockUser = {
-      uid: 'mock-user-id-123',
-      displayName: 'Sunext Executive (Demo)',
-      email: 'ceo@yenviet.com.vn',
-      photoURL: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=facearea&facepad=2&w=256&h=256&q=80',
+      uid: `mock-user-id-${role.toLowerCase().replace(/\s+/g, '-')}`,
+      displayName,
+      email,
+      photoURL,
     };
 
     if (isDemo) {
